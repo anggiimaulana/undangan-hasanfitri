@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Hasan & Fitri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body class="bg-primary">
+
+    <!-- Cover Section -->
+    <div id="cover" class="fixed inset-0 z-50 flex items-center justify-center">
+        <div class="text-center px-6 fade-in relative">
+            <!-- Floral Decoration -->
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" class="floral-corner-tl" alt="">
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" class="floral-corner-br" alt="">
+            
+            <div class="mb-4">
+                <svg class="ornament-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M100,50 Q80,30 60,50 Q40,70 20,50 M100,50 Q120,30 140,50 Q160,70 180,50" 
+                          stroke="#d4af37" stroke-width="1.5" fill="none"/>
+                    <circle cx="100" cy="50" r="3" fill="#d4af37"/>
+                </svg>
+            </div>
+            
+            <p class="text-base md:text-xl text-gray-600 tracking-widest mb-2">UNDANGAN PERNIKAHAN</p>
+            <h1 class="text-5xl md:text-7xl font-bold text-gold-dark mb-2">Hasan & Fitri</h1>
+            <div class="divider"></div>
+            <p class="text-base md:text-xl text-gray-700 mb-6">Kamis, 06 November 2025</p>
+            
+            <button id="openBtn" class="bg-gold hover:bg-gold-dark text-gray-100 px-8 py-3 rounded-full text-base md:text-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- Music Control -->
+    <button id="musicControl" class="fixed top-4 right-4 z-40 bg-white w-12 h-12 rounded-full shadow-lg hidden items-center justify-center music-btn">
+        <i id="musicIcon" class="fas fa-play text-gold text-sm"></i>
+    </button>
+
+    <!-- Bottom Navigation -->
+    <nav id="navBar" class="fixed bottom-4 left-1/2 transform -translate-x-1/2 z-40 bg-white rounded-full shadow-lg px-4 md:px-6 py-2 hidden">
+        <div class="flex gap-6 md:gap-10">
+            <a href="#hero" class="text-gold hover:text-gold-dark transition text-lg md:text-xl"><i class="fas fa-home"></i></a>
+            <a href="#couple" class="text-gold hover:text-gold-dark transition text-lg md:text-xl"><i class="fas fa-heart"></i></a>
+            <a href="#event" class="text-gold hover:text-gold-dark transition text-lg md:text-xl"><i class="fas fa-calendar"></i></a>
+            <a href="#location" class="text-gold hover:text-gold-dark transition text-lg md:text-xl"><i class="fas fa-map-marker-alt"></i></a>
+            <a href="#rsvp" class="text-gold hover:text-gold-dark transition text-lg md:text-xl"><i class="fas fa-envelope"></i></a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="mainContent" class="hidden">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-b from-gold-light to-white">
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" class="floral-left" alt="">
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" class="floral-right" alt="">
+            
+            <div class="container mx-auto px-6 text-center relative z-10" data-aos="fade-up">
+                <div class="mb-3">
+                    <svg class="ornament-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M100,50 Q80,30 60,50 Q40,70 20,50 M100,50 Q120,30 140,50 Q160,70 180,50" 
+                              stroke="#d4af37" stroke-width="1.5" fill="none"/>
+                        <circle cx="100" cy="50" r="3" fill="#d4af37"/>
+                    </svg>
+                </div>
+                <p class="text-base md:text-xl tracking-widest text-gray-600 mb-3">UNDANGAN PERNIKAHAN</p>
+                <h1 class="text-5xl md:text-7xl font-bold text-gold-dark mb-3">Hasan & Fitri</h1>
+                <div class="divider"></div>
+                <p class="text-base md:text-xl text-gray-700 mt-4">Kamis, 06 November 2025</p>
+            </div>
+        </section>
+
+        <!-- Couple Section -->
+        <!-- Couple Section -->
+        <section id="couple" class="py-16 bg-white relative">
+            <img src="https://cdn-icons-png.flaticon.com/512/3649/3649391.png" class="floral-corner-tl" alt="">
+            
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-5xl font-bold text-gold-dark mb-2">Mempelai</h2>
+                    <div class="divider"></div>
+                    <p class="text-base md:text-xl text-gray-600 mt-3 max-w-2xl mx-auto">
+                        Dengan mengucap syukur, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-6 max-w-5xl mx-auto">
+                    
+                    <!-- Groom -->
+                    <div class="text-center p-8 bg-gold-light/40 rounded-3xl shadow-sm hover:shadow-lg transition" data-aos="fade-right">
+                        <h3 class="text-2xl md:text-3xl font-bold text-gold-dark mb-1">Hasanuddin</h3>
+                        <p class="text-base md:text-xl text-gray-600 mb-3">Putra dari</p>
+                        <p class="text-base md:text-xl text-gray-700 leading-relaxed">
+                            Bapak Tarma (Alm)<br>&<br>Ibu Marpu'ah (Alm)
+                        </p>
+                        <p class="text-base md:text-xl text-gray-500 mt-3 italic">Pawidean</p>
+                    </div>
+
+                    <!-- Separator (&) -->
+                    <div class="text-center text-gold-dark text-2xl md:text-3xl font-serif font-bold" data-aos="zoom-in">
+                        &
+                    </div>
+
+                    <!-- Bride -->
+                    <div class="text-center p-8 bg-gold-light/40 rounded-3xl shadow-sm hover:shadow-lg transition" data-aos="fade-left">
+                        <h3 class="text-2xl md:text-3xl font-bold text-gold-dark mb-1">Fitriyana</h3>
+                        <p class="text-base md:text-xl text-gray-600 mb-3">Putri dari</p>
+                        <p class="text-base md:text-xl text-gray-700 leading-relaxed">
+                            Bapak Turah (Alm)<br>&<br>Ibu Sarinih (Alm)
+                        </p>
+                        <p class="text-base md:text-xl text-gray-500 mt-3 italic">Tegalmulya</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Section -->
+        <section id="event" class="py-12 bg-gold-light relative">
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" class="floral-left" alt="">
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" class="floral-right" alt="">
+            
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-10" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-5xl font-bold text-gold-dark mb-2">Acara</h2>
+                    <div class="divider"></div>
+                    <p class="text-base md:text-xl text-gray-600 mt-3 max-w-2xl mx-auto">Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir</p>
+                </div>
+
+                <div class="max-w-2xl mx-auto bg-white rounded-2xl shadow-xl p-8 sm:p-10 relative" data-aos="zoom-in">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3649/3649391.png" class="floral-corner-tl" alt="">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3649/3649391.png" class="floral-corner-br" alt="">
+                    
+                    <div class="text-center relative z-10">
+                        <div class="w-16 h-16 bg-gold-light rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i class="fas fa-ring text-2xl md:text-3xl text-gold"></i>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gold-dark mb-4">Akad Nikah</h3>
+                        
+                        <div class="space-y-2 text-gray-700">
+                            <p class="font-semibold text-base md:text-xl text-gold-dark">Kamis, 06 November 2025</p>
+                            <p>Pukul 13.00 WIB</p>
+                            <div class="divider my-3"></div>
+                            <p class="font-semibold text-gold-dark text-xl">Rumah Mempelai Wanita</p>
+                            <p>Desa Kedokan Bunder, Blok Blengur</p>
+                            <p class="text-base md:text-xl">(Belakang TB Kaya Mulya Kedokan Bunder)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="location" class="py-12 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-10" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-5xl font-bold text-gold-dark mb-2">Lokasi Acara</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-gold-light p-6 rounded-2xl mb-6 text-center">
+                        <i class="fas fa-map-marker-alt text-3xl text-gold mb-3"></i>
+                        <p class="font-semibold text-xl text-gold-dark mb-2">Rumah Mempelai Wanita</p>
+                        <p class="text-base md:text-xl text-gray-700">Desa Kedokan Bunder, Blok Blengur</p>
+                        <p class="text-base md:text-xl text-gray-600">(Belakang TB Jaya Mulia Kedokan Bunder)</p>
+                        <p class="text-base md:text-xl text-gray-600">Indramayu, Jawa Barat</p>
+                    </div>
+
+                    <div class="map-responsive rounded-2xl overflow-hidden shadow-lg mb-6">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d991.0427309990171!2d108.40985828427227!3d-6.500034042931672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6ec314d0b661a3%3A0x174b054f07319b0f!2sTB.%20JAYA%20MULIA!5e0!3m2!1sid!2sid!4v1762059317802!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="https://www.google.com/maps/search/?api=1&query=TB.+JAYA+MULIA+Kedokan+Bunder" target="_blank" class="inline-block bg-gold hover:bg-gold-dark text-white px-8 py-3 rounded-full text-base md:text-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl">
+                            <i class="fas fa-directions mr-2"></i>Buka di Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Section -->
+        <section id="rsvp" class="py-12 bg-gold-light relative">
+            <img src="https://cdn-icons-png.flaticon.com/512/3649/3649391.png" class="floral-corner-tl" alt="">
+            <img src="https://cdn-icons-png.flaticon.com/512/3649/3649391.png" class="floral-corner-br" alt="">
+            
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-10" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-5xl font-bold text-gold-dark mb-2">Kirim Ucapan & Doa</h2>
+                    <div class="divider"></div>
+                    <p class="text-base md:text-xl text-gray-600 mt-3">Berikan ucapan dan doa terbaik untuk kami</p>
+                </div>
+
+                <div class="max-w-xl mx-auto bg-white rounded-2xl shadow-xl p-6 sm:p-8" data-aos="zoom-in">
+                    <form action="https://formsubmit.co/hasanuddinfitriyana@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="Ucapan dari Website Undangan Hasan & Fitri">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        
+                        <div class="mb-4">
+                            <label class="block text-base md:text-xl font-semibold text-gold-dark mb-2" for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" required 
+                                   class="w-full px-4 py-2 text-base md:text-xl border border-gray-300 rounded-lg focus:outline-none focus:border-gold transition"
+                                   placeholder="Masukkan nama lengkap Anda">
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="block text-base md:text-xl font-semibold text-gold-dark mb-2" for="email">Email</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-2 text-base md:text-xl border border-gray-300 rounded-lg focus:outline-none focus:border-gold transition"
+                                   placeholder="Masukkan email Anda">
+                        </div>
+
+                        <div class="mb-6">
+                            <label class="block text-base md:text-xl font-semibold text-gold-dark mb-2" for="message">Ucapan & Doa</label>
+                            <textarea id="message" name="message" required rows="4"
+                                      class="w-full px-4 py-2 text-base md:text-xl border border-gray-300 rounded-lg focus:outline-none focus:border-gold transition resize-none"
+                                      placeholder="Tuliskan ucapan dan doa terbaik Anda..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gold hover:bg-gold-dark text-white py-3 rounded-full text-base md:text-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl">
+                            <i class="fas fa-paper-plane mr-2"></i>Kirim Ucapan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section id="closing" class="py-12 bg-gradient-to-b from-white to-gold-light text-center relative">
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" class="floral-left" alt="">
+            <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" class="floral-right" alt="">
+            
+            <div class="container mx-auto px-6 max-w-3xl" data-aos="fade-up">
+                <div class="mb-4">
+                    <svg class="ornament-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M100,50 Q80,30 60,50 Q40,70 20,50 M100,50 Q120,30 140,50 Q160,70 180,50" 
+                              stroke="#d4af37" stroke-width="1.5" fill="none"/>
+                        <circle cx="100" cy="50" r="3" fill="#d4af37"/>
+                    </svg>
+                </div>
+                
+                <p class="text-base md:text-xl text-gray-700 leading-relaxed mb-6">
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kami.
+                </p>
+                <p class="text-base md:text-xl text-gray-700 leading-relaxed mb-8">
+                    Atas kehadiran dan doa restu dari Bapak/Ibu/Saudara/i, kami ucapkan terima kasih.
+                </p>
+                
+                <h3 class="text-3xl md:text-5xl font-bold text-gold-dark mb-3">Hasan & Fitri</h3>
+                <div class="divider"></div>
+                <p class="text-base md:text-xl text-gray-600 mt-4 mb-10">Turut Mengundang<br>Segenap Keluarga</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+        <source src="assets/music/lagu-pernikahan-kita.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
